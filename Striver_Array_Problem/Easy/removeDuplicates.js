@@ -3,7 +3,7 @@ function removeDuplicates(arr) {
     arr.length = unique.length;
     for (let i = 0; i < arr.length; i++) {        //⏱ Time Complexity --> O(n) + O(n) + O(n) = O(3n) → O(n)
         arr[i] = unique[i];                       //💾 Space Complexity --> Set O(n) + [...]array O(n) = O(2n) → O(n)
-    }                                       
+    }
     return arr.length;
 }
 
@@ -48,6 +48,16 @@ function removeDuplicates4(arr4) {
 
 console.log(removeDuplicates4([]));
 
-function removeDuplicates5(arr5){
-    let 
+function removeDuplicates5(arr5) {
+    let unique = [];
+    for (let num of arr5) {
+        if (unique.length === 0 || unique[unique.length - 1] !== num) {
+            unique.push(num);
+        }
+    }
+    arr5.length = unique.length;
+    for (let i = 0; i < arr5.length; i++) {        //⏱ Time Complexity --> O(n) + O(n) = O(2n) → O(n)
+        arr5[i] = unique[i];                       //💾 Space Complexity --> array O(n) → O(n)
+    }
+    return arr5.length;
 }

@@ -45,8 +45,3 @@ function secondLargest2(arr2){
 
 console.log(secondLargest2([45,23,90,134,2,45]));  
 
-function secondLargest(arr3){
-    let max = arr[0];
-    let sMax = -Infinity;
-    for()
-}
